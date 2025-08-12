@@ -1,0 +1,90 @@
+p {
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.top-title {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.web-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    background-color: red;
+    display: inline-block;
+    width: 200px;
+    height: 35px;
+    text-align: center;
+
+}
+
+.Hire {
+    display: inline-block;
+}
+
+.thumbnail {
+    height: 200px;  
+    width: 300px;
+    object-fit: cover;
+    
+}
+
+.searchbar {
+    font-size: 20px;
+    display: inline-block;
+    width: 300px;
+    height: 25px;
+    border-radius: 150px;
+}
+
+.video-title {
+    margin-top: 0;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25px;
+    margin-bottom: 15px;
+}
+
+.video-author {
+    margin-bottom: 6px;
+}
+
+.video-author,
+.views {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+}
+
+.video-preview {
+    width: 300px;
+    display: inline-block;
+    margin-right: 15px;
+    vertical-align: top;
+    margin-bottom: 20px;
+}
+
+.profile-box {
+    display: inline-block;
+    width: 50px;
+    margin-right: 5px;
+    vertical-align: top;
+}
+
+.description-box {
+    width: 200px;
+    display: inline-block;
+}
+
+.profile-pic {  
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+.thumbnail-row {
+    margin-bottom: 5px;
+}
